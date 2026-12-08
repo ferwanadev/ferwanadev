@@ -149,7 +149,7 @@ I build the server side of products: APIs, data models, authentication and the b
 <!-- ===================== FOOTER ===================== -->
 <div align="center">
 
-**Let's build something reliable.** See my [portfolio](https://ferwanadev.vercel.app/), or reach me on [LinkedIn](https://www.linkedin.com/in/mohammed-ferwana/) or at [mohammedferwana2@gmail.com](mailto:mohammedferwana2@gmail.com). Also on [Baaeed](https://baaeed.com/u/ferwanadev).
+**Let's build something reliable.** See my [portfolio](https://ferwanadev.vercel.app/), or reach me on [LinkedIn](https://www.linkedin.com/in/mohammed-ferwana/) or at [mohammedferwana2@gmail.com](mailto:mohammedferwana2@gmail.com). Also on [Baaeed](https://baaeed.com/u/ferwanadev), [dev.to](https://dev.to/ferwanadev), [Hashnode](https://hashnode.com/@ferwanadev) and [Stack Overflow](https://stackoverflow.com/users/28443669/mohammed-ferwana).
 
 <img src="assets/footer.svg" width="100%" height="110" alt="" />
 
