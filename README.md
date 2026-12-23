@@ -15,7 +15,7 @@
 - **Backend Engineer, SAIOS Technology** · Aug 2022 to present<br/>Built the whole backend of [SAIOS Academy](https://academy.saios.space), a live Arabic learning platform. Team lead on other company projects.
 - **Co-founder, Team Lead and Backend Engineer, Sawn** · Jun 2026 to present<br/>70 API endpoints, live in production.
 - **Software Engineer Intern, TAQAT** · Apr to Jul 2026<br/>Team leader and only backend developer of TeamLine.
-- **Team Lead, Clinic Management System**<br/>Led a team of 5 on a single-clinic MVP in 22 days. Node.js, Express, PostgreSQL and React.
+- **Team Lead, Clinic Management System**<br/>Led a team of 5 on a single-clinic MVP in 22 days. Backend on Node.js, Express and PostgreSQL, frontend on React.
 - **Competitor, IEEEXtreme 20.0** · October 2026<br/>24-hour global programming contest.
 - **Computer Systems Engineering, Al-Azhar University, Gaza** · 2022 to 2027 (expected)
 
