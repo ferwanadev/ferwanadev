@@ -66,7 +66,7 @@ def frame_defs(gid):
 # 1) Terminal: `curl /api/v1/me` with a typed command and a JSON reply
 # =====================================================================
 def terminal():
-    W, H = 860, 452
+    W, H = 860, 427
     cmd = "curl -s localhost:3000/api/v1/me | jq"
     # Only facts Mohammed stated. Edit here, then re-run the script.
     body = [
@@ -74,9 +74,8 @@ def terminal():
         ('  "name": "Mohammed Ferwana",', None),
         ('  "role": "Backend Engineer",', None),
         ('  "location": "Gaza, Palestine",', None),
+        ('  "work": "Backend Engineer @ SAIOS Technology",', None),
         ('  "education": "Computer Systems Engineering @ Al-Azhar University",', None),
-        ('  "graduating": 2027,', None),
-        ('  "cgpa": 93.3,', None),
         ('  "stack": ["Node.js", "Express", "MongoDB", "PostgreSQL"],', None),
         ('  "building": "Sawn, a multi-tenant claims SaaS for insurers",', None),
         ('  "focus": ["REST APIs", "RBAC", "state machines", "testing"]', None),

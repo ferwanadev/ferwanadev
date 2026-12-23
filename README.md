@@ -20,7 +20,7 @@
 
 <br/>
 
-I build the server side of products: APIs, data models, authentication and the business rules between them. My main stack is **Node.js, Express and MongoDB**, and I am adding **PostgreSQL** to my daily work. I study **Computer Systems Engineering at Al-Azhar University, Gaza** (class of 2027, CGPA 93.3).
+I build the server side of products: APIs, data models, authentication and the business rules between them. My main stack is **Node.js, Express and MongoDB**, and I am adding **PostgreSQL** to my daily work. I am a Backend Engineer at **SAIOS Technology** since 2022 and the co-founder of **Sawn**.
 
 <img src="assets/divider.svg" width="100%" height="8" alt="" />
 
@@ -72,7 +72,7 @@ I build the server side of products: APIs, data models, authentication and the b
 
 ### Sawn
 
-**Motor insurance claims SaaS.** B2B platform for insurance companies. A claim moves from first report to field inspection, review and final decision across a web dashboard and a Flutter field app. I am a co-founder and the sole backend engineer: API design, data model, tests and deployment.
+**Motor insurance claims SaaS.** B2B platform for insurance companies. A claim moves from first report to field inspection, review and final decision across a web dashboard and a Flutter field app. I am the co-founder, team lead and only backend engineer: API design, data model, tests and deployment.
 
 <div align="center">
   <img src="assets/claim-lifecycle.svg" width="100%" alt="Sawn claim lifecycle state machine with 10 states" />
@@ -81,7 +81,7 @@ I build the server side of products: APIs, data models, authentication and the b
 - Multi-tenant REST API on **Node.js, Express 5, MongoDB and Mongoose**, with Joi validation and JWT auth for three roles: Admin, Claims Officer and Field Adjuster.
 - **10-state claim lifecycle** with role-guarded transitions and a full audit timeline for every status change.
 - **Map-based dispatch:** adjusters ranked by distance to the accident, with a workload cap of 3 active claims. An officer override leaves an audit note.
-- Evidence photos and digital signatures on **Cloudinary**, push notifications through **Firebase Cloud Messaging**, PDF claim reports.
+- Evidence photos on **Cloudinary**, push notifications through **Firebase Cloud Messaging**, PDF claim reports.
 - Public claim tracking link, coverage check at intake, loss assessment with deductible rules.
 - **1248 automated tests across 63 suites** (full run, 11 Nov 2026). API deployed on Render, dashboard on Vercel. 4th place at Startup MVP Bootcamp.
 
@@ -90,14 +90,30 @@ I build the server side of products: APIs, data models, authentication and the b
 
 ### TeamLine
 
-**Project management backend for small teams.** Built during the 144-hour TAQAT intensive training at Code Map. I was the backend developer and the team lead.
+**Kanban workspace for Arabic-speaking teams.** I was the team leader and the only backend developer, in a team of five, at TAQAT.
 
-- REST API on **Node.js, Express and MongoDB**, with JWT authentication and bcrypt password hashing.
-- Modules for workspaces, boards, tasks, time tracking, reports and a dashboard.
-- Feature-based layout: each module has its own routes, controller, service and model.
+- REST API on **Node.js, Express and MongoDB**: 52 endpoints in 8 modules.
+- JWT access and refresh tokens, with workspace roles.
+- Boards, columns, tasks, time tracking, and reports exported to CSV and PDF.
+- Real-time task updates and version-guarded task moves.
 
 <a href="https://team-line-frontend-eight.vercel.app/"><img src="https://img.shields.io/badge/Open%20the%20live%20app-22D3EE?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0D1117" alt="Open the TeamLine live app" /></a>
 <a href="https://github.com/Team-line/TeamLine-Backend"><img src="https://img.shields.io/badge/TeamLine%20backend%20source-8B5CF6?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117" alt="Open the TeamLine backend repository on GitHub" /></a>
+
+### TalentVault
+
+**Candidate profile system built for Simera.** Team Lead and Backend Lead of a team of five.
+
+- Reads a CV and a LinkedIn file with an LLM, and resolves conflicts with fixed rules.
+- 96.3% of fields extracted correctly on the test dataset. 830 automated tests.
+- Node.js, Express, PostgreSQL and Jest. [Source code](https://github.com/ferwanadev/simera-project-p3).
+
+### SAIOS Academy
+
+**Live Arabic learning platform by SAIOS Technology.** I was responsible for its whole backend.
+
+- Node.js, Express and MongoDB, with authentication and authorization by user role and resource ownership.
+- Live at [academy.saios.space](https://academy.saios.space).
 
 <img src="assets/divider.svg" width="100%" height="8" alt="" />
 
@@ -118,17 +134,15 @@ I build the server side of products: APIs, data models, authentication and the b
 ## Experience and more work
 
 <details>
-<summary><b>Experience and programs</b>: TAQAT · SAIOS Academy · GSG · Clinic Management System · Masar Tech · Areisto Software · IEEEXtreme</summary>
+<summary><b>Experience</b>: SAIOS Technology · Sawn · TAQAT · Clinic Management System · IEEEXtreme</summary>
 <br/>
 
 | Where | Role | Highlights |
 | :--- | :--- | :--- |
-| **TAQAT** · TeamLine | Backend Developer and Team Lead | 144-hour intensive training at Code Map, 2026 |
-| **SAIOS Academy** · SAIOS Technology | Backend Developer | Authentication audit and role-based access review on an LMS backend. |
-| **GSG** · Market Ready Developer Program | Team Lead | Resume parsing and profile sync project with Simera. |
+| **SAIOS Technology** | Backend Engineer | Aug 2022 to present. Built the backend of SAIOS Academy. Team lead on other company projects. |
+| **Sawn** | Co-founder, Team Lead and Backend Engineer | Jun 2026 to present. 70 API endpoints, live in production. |
+| **TAQAT** · TeamLine | Software Engineer Intern | Apr to Jul 2026. Team leader and only backend developer. |
 | **Clinic Management System** | Team Lead | Led a team of 5 on a single-clinic MVP in 22 days. Backend on Node.js, Express and PostgreSQL. Frontend on React. |
-| **Masar Tech** | Assistant Trainer | Startup MVP Bootcamp 2, starting Nov 2026 |
-| **Areisto Software** | Backend Developer Trainee | Khireej Qader Program |
 | **IEEEXtreme 20.0** | Competitor | 24-hour global programming contest, October 2026 |
 
 </details>
