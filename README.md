@@ -12,14 +12,12 @@
 <!-- ===================== EXPERIENCE ===================== -->
 ## Experience
 
-| Where | Role | Highlights |
-| :--- | :--- | :--- |
-| **SAIOS Technology** | Backend Engineer | Aug 2022 to present. Built the whole backend of [SAIOS Academy](https://academy.saios.space), a live Arabic learning platform. Team lead on other company projects. |
-| **Sawn** | Co-founder, Team Lead and Backend Engineer | Jun 2026 to present. 70 API endpoints, live in production. |
-| **TAQAT** (TeamLine) | Software Engineer Intern | Apr to Jul 2026. Team leader and only backend developer. |
-| **Clinic Management System** | Team Lead | Led a team of 5 on a single-clinic MVP in 22 days. Node.js, Express, PostgreSQL and React. |
-| **IEEEXtreme 20.0** | Competitor | 24-hour global programming contest, October 2026. |
-| **Al-Azhar University, Gaza** | Computer Systems Engineering | 2022 to 2027 (expected). |
+- **Backend Engineer, SAIOS Technology** · Aug 2022 to present<br/>Built the whole backend of [SAIOS Academy](https://academy.saios.space), a live Arabic learning platform. Team lead on other company projects.
+- **Co-founder, Team Lead and Backend Engineer, Sawn** · Jun 2026 to present<br/>70 API endpoints, live in production.
+- **Software Engineer Intern, TAQAT** · Apr to Jul 2026<br/>Team leader and only backend developer of TeamLine.
+- **Team Lead, Clinic Management System**<br/>Led a team of 5 on a single-clinic MVP in 22 days. Node.js, Express, PostgreSQL and React.
+- **Competitor, IEEEXtreme 20.0** · October 2026<br/>24-hour global programming contest.
+- **Computer Systems Engineering, Al-Azhar University, Gaza** · 2022 to 2027 (expected)
 
 <!-- ===================== PROJECTS ===================== -->
 ## Featured work
